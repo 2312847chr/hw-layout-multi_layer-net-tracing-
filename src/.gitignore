@@ -1,0 +1,42 @@
+# C++ 编译产物
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+
+# 构建目录
+build/
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+
+# IDE 文件
+.vscode/
+*.vcxproj
+*.sln
+*.suo
+*.user
+
+# CMake 相关
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# 临时文件
+*.swp
+*.swo
+*~
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
